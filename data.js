@@ -25,7 +25,7 @@ const SITE = {
   hobbies: [{ name: "ถ่ายรูป / เที่ยว", imgs: ["images/2.jpg", "images/1.jpg", "images/3.jpg"], desc: "รู้สึกทำให้อยู่กับตัวเอง", icon: "🎮" },
             { name: "เล่นเกม", desc: "สนุก", icon: "🎮" },
             { name: "บาริสต้า",imgs: ["images/c1.jpg", "images/c2.jpg", "images/c3.jpg", "images/c4.jpg", "images/c5.jpg", "images/c6.jpg"], desc: "ชอบทำกาแฟ", icon: "🎨" },
-            { name: "ออกแบบ", imgs: ["images/d1.png", "images/d2.png", "images/d3.png", "images/d4.png"], desc: "สนุก", icon: "🎨" }
+            { name: "ออกแบบ", imgs: ["images/pla1.png","images/d1.png", "images/d2.png", "images/d3.png", "images/d4.png"], desc: "สนุก", icon: "🎨" }
         ],
 
   // ทักษะ: { name: "ชื่อทักษะ", level: 80, logo: "figma" }  (level = 0–100 เปอร์เซ็นต์)
